@@ -1,4 +1,4 @@
-﻿package pk.edu.comsats.csc418;
+package pk.edu.comsats.csc418;
 
 public class Calculator {
 
@@ -19,5 +19,10 @@ public class Calculator {
             throw new IllegalArgumentException("Cannot divide by zero");
         }
         return a / b;
+    }
+
+    /** Personal formula for N = 81: K = (81 mod 9) + 2 = 2, C = 81 mod 13 = 3. */
+    public long score(int x) {
+        return x * 2L + 3;
     }
 }
